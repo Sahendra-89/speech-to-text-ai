@@ -42,7 +42,7 @@ def transcribe_audio(file_path: str, language: str = None):
     segments, info = model.transcribe(
         file_path,
         language=target_language,
-        beam_size=5,
+        beam_size=1,
         vad_filter=True
     )
 
@@ -56,7 +56,7 @@ def transcribe_audio(file_path: str, language: str = None):
         fallback_segments, fallback_info = model.transcribe(
             file_path,
             language=target_language,
-            beam_size=5,
+            beam_size=1,
             vad_filter=False
         )
         text = " ".join(
