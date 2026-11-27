@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.env
+.env.*
+*.wav
+*.mp3
+*.webm
+*.ogg
+*.m4a
